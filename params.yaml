@@ -1,0 +1,13 @@
+preprocess:
+  test_size: 0.2
+  random_state: 42
+
+train:
+  algorithm: SVC
+  kernel: linear
+  C: 1.0
+  max_features: 5000
+  ngram_min: 1
+  ngram_max: 2
+  probability: true
+  random_state: 42
